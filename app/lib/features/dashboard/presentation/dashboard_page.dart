@@ -59,7 +59,7 @@ class _Content extends StatelessWidget {
       title: 'Assistente de Voz',
       subtitle: 'Fale com a Smart Chair.',
       color: AppColors.purple,
-      onTap: () => context.go('/voice'),
+      onTap: () => context.push('/voice'),
     );
 
     return SingleChildScrollView(

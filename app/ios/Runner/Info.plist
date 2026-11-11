@@ -70,5 +70,9 @@
 	<string>Usado para conectar à cadeira inteligente.</string>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>Usado para conectar ao Raspberry Pi na rede local.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Usado para receber comandos de voz da cadeira.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Usado para entender os comandos de voz.</string>
 </dict>
 </plist>

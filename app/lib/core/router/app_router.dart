@@ -6,6 +6,7 @@ import '../widgets/app_shell.dart';
 import '../widgets/placeholder_page.dart';
 import '../../features/history/presentation/history_page.dart';
 import '../../features/settings/presentation/settings_page.dart';
+import '../../features/voice/presentation/voice_page.dart';
 
 final appRouter = GoRouter(
   initialLocation: '/',
@@ -40,7 +41,7 @@ final appRouter = GoRouter(
         StatefulShellBranch(routes: [
           GoRoute(
             path: '/voice',
-            builder: (_, __) => const PlaceholderPage(title: 'Assistente de Voz'),
+            builder: (_, __) => const VoicePage(),
           ),
         ])
       ],
