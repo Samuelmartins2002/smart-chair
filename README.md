@@ -290,23 +290,6 @@ flutter pub get
 flutter run
 ```
 
-### Servidor Simulado
-
-A pasta `pi/` contém uma implementação de servidor simulado para testes da comunicação com o aplicativo, permitindo validar o envio e recebimento de mensagens sem depender inicialmente da cadeira física.
-
----
-
-## 📊 Diagrama de Sequência
-
-<!-- Adicione o diagrama na pasta images/ -->
-
-<div align="center">
-  <img src="images/diagrama-sequencia.png" alt="Diagrama de sequência da Smart Chair" width="900">
-  <p><em>Comunicação entre usuário, ESP32, Raspberry Pi, motores e aplicativo Flutter.</em></p>
-</div>
-
----
-
 ## 🎯 Objetivo do Projeto
 
 Desenvolver uma solução de mobilidade motorizada com controle intuitivo por gestos, integrando sistemas embarcados, sensores inerciais, processamento de dados, acionamento de motores e desenvolvimento mobile.
