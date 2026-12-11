@@ -13,7 +13,7 @@ A arquitetura permite duas formas principais de interação: **controle por gest
 <!-- Adicione a imagem da cadeira na pasta images/ com o nome cadeira.jpg -->
 
 <div align="center">
-  <img src="images/cadeira.jpg" alt="Protótipo da Smart Chair" width="650">
+  <img src="images/cadeira.png" alt="Protótipo da Smart Chair" width="650">
   <p><em>Protótipo da cadeira de rodas motorizada desenvolvido no projeto.</em></p>
 </div>
 
